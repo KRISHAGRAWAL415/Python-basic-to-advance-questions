@@ -19,8 +19,10 @@ a = float(input("enter the first number :-"))
 b = float(input("enter the second number :-"))
 if(a>b):
     print(f"{a} is the greatest")
-else:
+elif(a<b):
     print(f"{b} is the greatest")
+else:
+    print("both the number are equal")
 
 #Q14 Write a Python program to accept three numbers from the user and find the greatest among them.
 a = float(input("enter the first number :-"))
