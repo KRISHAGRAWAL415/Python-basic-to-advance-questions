@@ -37,3 +37,19 @@ if n == rev:
     print("The string is a palindrome.")
 else:
     print("The string is not a palindrome.")
+
+#Q22 Print all even numbers between 1 and 20 by using while loop.
+n = 2
+while n <= 20:
+    print(n)
+    n += 2 
+    
+#Q23 Ask the user for a positive integer N and calculate the sum of all numbers from 1 to N.
+n = int(input("Enter a positive integer: "))
+total = 0
+i = 1
+while i <= n:
+    total += i
+    i += 1
+print("The sum is:", total) 
+
