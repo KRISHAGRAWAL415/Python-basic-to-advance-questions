@@ -1,9 +1,9 @@
-#Q1 Create a function to print a message.
+#Q24 Create a function to print a message.
 def hello():
     print("hello everyone it is a function")
 hello()
 
-#Q2 Write a function named add_numbers(a, b) that takes two numbers as parameters and prints their sum.
+#Q25 Write a function named add_numbers(a, b) that takes two numbers as parameters and prints their sum.
 def add_numbers(a, b):
     print(a + b)
     return a + b
@@ -13,14 +13,14 @@ result1 = add_numbers(a, b)
  ##OR##
 result2 = add_numbers(20, 30)
 
-#Q3 Write a function named square(num) that returns the square of a given number.
+#Q26 Write a function named square(num) that returns the square of a given number.
 def square(num):
     print(num**2)
     return num**2
 num = int(input("enter the number :- "))
 square(num)
 
-#Q4 Write a function named check_even_odd(num) that checks whether a given number is even or odd and prints the result.
+#Q27 Write a function named check_even_odd(num) that checks whether a given number is even or odd and prints the result.
 def check_even_odd(num):
     if num%2==0:
         print(f"{num} is even")
@@ -29,7 +29,7 @@ def check_even_odd(num):
 num = int(input("enter the number :- "))
 check_even_odd(num)
 
-#Q5 Write a function named find_greatest(a, b, c) that takes three numbers as parameters and returns the greatest number.
+#Q28 Write a function named find_greatest(a, b, c) that takes three numbers as parameters and returns the greatest number.
 def find_greatest(a, b, c):
     if a >= b and a >= c:
         return a
@@ -43,7 +43,7 @@ c= float(input("enter the third number :-"))
 greatest = find_greatest(a, b, c)
 print(f"The greatest number among {a}, {b}, and {c} is: {greatest}")   
 
-#Q6 Write a function named count_vowels(text) that takes a string as a parameter and returns the total number of vowels (a, e, i, o, u) in it.
+#Q29 Write a function named count_vowels(text) that takes a string as a parameter and returns the total number of vowels (a, e, i, o, u) in it.
 def count_vowels(text):
     count = 0
     for char in text:
@@ -53,3 +53,13 @@ def count_vowels(text):
 text = input("enter the string :- ")
 result = count_vowels(text)
 print("Total vowels:", result)
+
+#Q30 Write a function named factorial(num) that calculates and returns the factorial of a given number using a loop.
+def factorial(num):
+    fact = 1
+    for i in range(1,num+1):
+        fact *= i
+    return fact
+num = int(input("Enter a positive integer: "))
+result = factorial(num)
+print(f"The factorial of {num} is: {result}")
