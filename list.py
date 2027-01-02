@@ -1,7 +1,12 @@
 #Q31 Print all positive and negative elements separately.
 a = [21,34,-87,54,-32,-26]
-positive = [x for x in a if x > 0]
-negative = [x for x in a if x < 0]
+positive = []
+negative = []
+for i in a :
+    if i >= 0:
+        positive.append(i)
+    else:
+        negative.append(i)
 print("Positive elements:", positive)
 print("Negative elements:", negative)
 
